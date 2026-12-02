@@ -1,0 +1,7 @@
+Sleep pattern prediction - run summary
+Model: CategoricalNB on OrdinalEncoder-encoded features; split test_size=0.2, random_state=42, stratify=y; train 92 / test 24
+Test accuracy (Naive Bayes): 0.9583
+Test macro F1: 0.9564
+Test balanced accuracy: 0.9667
+Majority-class baseline accuracy: 0.6250
+Leakage note: the target Sleep_Binary is derived from the sleep-hours survey question, and that same question column stays in the feature set, so the accuracy is inflated by design.
