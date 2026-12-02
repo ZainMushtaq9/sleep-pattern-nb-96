@@ -1,0 +1,24 @@
+,correlation_with_target
+" During the past month, how often have you had trouble sleeping because you: (choose an option that indicate the most accurate reply for the majority of days and nights in the past month) [Wake up in the middle of the night or early morning]",-0.2833504225477627
+" During the past month, how often have you had trouble sleeping because you: (choose an option that indicate the most accurate reply for the majority of days and nights in the past month) [Have bad dreams]",-0.21885358360407128
+" During the past month, how often have you had trouble sleeping because you: (choose an option that indicate the most accurate reply for the majority of days and nights in the past month) [Cannot get to sleep within 30 minutes]",-0.19990913443327343
+" During the past month, how often have you had trouble sleeping because you: (choose an option that indicate the most accurate reply for the majority of days and nights in the past month) [Feel too hot]",-0.16830643442669907
+What time have you usually gotten up in the morning in the past month?,-0.14818391294711916
+" During the past month, how often have you had trouble sleeping because you: (choose an option that indicate the most accurate reply for the majority of days and nights in the past month) [Cough or snore loudly]",-0.07232482444417145
+What is your stress level in these given situations [A week before exams],-0.071583657356019
+Gender,-0.05861093359353672
+Age,-0.04517816123981341
+" During the past month, how often have you had trouble sleeping because you: (choose an option that indicate the most accurate reply for the majority of days and nights in the past month) [Feel too cold]",-0.03948763659646018
+"Have you ever been diagnosed with a mental health condition by a professional (doctor, therapist, etc.)?",-0.038931683376199254
+" During the past month, how often have you had trouble sleeping because you: (choose an option that indicate the most accurate reply for the majority of days and nights in the past month) [Have pain]",-0.016456140505865705
+" During the past month, how often have you had trouble sleeping because you: (choose an option that indicate the most accurate reply for the majority of days and nights in the past month) [Have to get up to use the bathroom]",-0.00910492746329291
+What is your stress level in these given situations [Confronting someone],0.006560425772643009
+What is your stress level in these given situations [You have to submit an assignment in less than a day],0.009337950588953772
+Have you ever received treatment/support for a mental health problem?,0.03218696997235117
+What is your stress level in these given situations [Asking for an extra ketchup packet at a restaurant],0.036820900795144766
+What is your stress level in these given situations [Asking for help],0.08333473988618183
+How long has it taken you to fall asleep each night in the past month?,0.09811621856463416
+When have you usually gone to bed in the past month?,0.15610503157824607
+What is your stress level in these given situations [Meeting a new person ],0.16505602426574395
+What is your stress level in these given situations [Doing something without help],0.2044688301144885
+How many hours of actual sleep did you get on an average for the past month? (maybe different from the number of hours spent in bed),0.6695626591344128

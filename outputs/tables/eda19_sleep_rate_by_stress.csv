@@ -1,0 +1,35 @@
+situation,stress_level,n,sleep_7plus_rate
+You have to submit an assignment in less than a day,mild,24,0.625
+You have to submit an assignment in less than a day,moderate,47,0.617
+You have to submit an assignment in less than a day,not stressed,23,0.565
+You have to submit an assignment in less than a day,severe,16,0.75
+You have to submit an assignment in less than a day,very severe,6,0.5
+A week before exams,mild,26,0.615
+A week before exams,moderate,38,0.632
+A week before exams,not stressed,26,0.731
+A week before exams,severe,17,0.529
+A week before exams,very severe,9,0.444
+Asking for an extra ketchup packet at a restaurant,mild,20,0.6
+Asking for an extra ketchup packet at a restaurant,moderate,12,0.75
+Asking for an extra ketchup packet at a restaurant,not stressed,72,0.569
+Asking for an extra ketchup packet at a restaurant,severe,12,0.833
+Meeting a new person ,mild,32,0.594
+Meeting a new person ,moderate,24,0.5
+Meeting a new person ,not stressed,31,0.581
+Meeting a new person ,severe,21,0.762
+Meeting a new person ,very severe,8,0.875
+Asking for help,mild,34,0.588
+Asking for help,moderate,36,0.583
+Asking for help,not stressed,22,0.682
+Asking for help,severe,19,0.632
+Asking for help,very severe,5,0.8
+Confronting someone,mild,25,0.64
+Confronting someone,moderate,35,0.629
+Confronting someone,not stressed,15,0.667
+Confronting someone,severe,22,0.409
+Confronting someone,very severe,19,0.789
+Doing something without help,mild,38,0.526
+Doing something without help,moderate,28,0.536
+Doing something without help,not stressed,36,0.722
+Doing something without help,severe,8,0.75
+Doing something without help,very severe,6,0.833

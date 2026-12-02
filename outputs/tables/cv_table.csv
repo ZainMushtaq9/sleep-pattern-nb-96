@@ -1,0 +1,4 @@
+fold,accuracy,note
+1,0.9355,unseen codes mapped to fold-training mode
+2,0.9677,unseen codes mapped to fold-training mode
+3,0.9,unseen codes mapped to fold-training mode

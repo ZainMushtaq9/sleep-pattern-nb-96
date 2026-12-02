@@ -1,0 +1,6 @@
+What is your stress level in these given situations [You have to submit an assignment in less than a day],target_rate,n
+mild,0.625,24
+moderate,0.617,47
+not stressed,0.565,23
+severe,0.75,16
+very severe,0.5,6

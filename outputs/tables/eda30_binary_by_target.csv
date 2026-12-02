@@ -1,0 +1,8 @@
+feature,value,n,sleep_7plus_rate
+Have you ever been diagnosed with a ment,No,107,0.626
+Have you ever been diagnosed with a ment,Yes,9,0.556
+Have you ever received treatment/support,No,104,0.615
+Have you ever received treatment/support,Yes,12,0.667
+Gender,Female,62,0.661
+Gender,Male,52,0.558
+Gender,Non-binary,2,1.0
